@@ -1,0 +1,1303 @@
+[
+  {
+    "id": 1,
+    "sourceId": 1,
+    "question": "Bậc của một đỉnh trong đồ thị có hướng là",
+    "options": [
+      "Tổng của bậc ra và bậc vào tại đỉnh đó",
+      "Số cạnh đi qua đỉnh đó",
+      "Số cung đi ra từ đỉnh đó",
+      "Số cung đi vào đỉnh đó"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 1 trong bộ Toán rời rạc 2. Đáp án đúng: Tổng của bậc ra và bậc vào tại đỉnh đó"
+  },
+  {
+    "id": 2,
+    "sourceId": 2,
+    "question": "Bậc của một đỉnh trong đồ thị vô hướng là",
+    "options": [
+      "Tổng của bậc ra và bậc vào tại đỉnh đó",
+      "Số cạnh đi qua đỉnh đó",
+      "Số cung đi ra từ đỉnh đó",
+      "Số cung đi vào đỉnh đó"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 2 trong bộ Toán rời rạc 2. Đáp án đúng: Số cạnh đi qua đỉnh đó"
+  },
+  {
+    "id": 3,
+    "sourceId": 3,
+    "question": "Khuyên là gì?",
+    "options": [
+      "Là đường đi từ một đỉnh đến một đỉnh khác",
+      "Là một đường đi qua tối thiểu 3 đỉnh",
+      "Là một đường đi qua tối thiểu 3 cạnh",
+      "Là đường đi từ một đỉnh đến chính nó"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 3 trong bộ Toán rời rạc 2. Đáp án đúng: Là đường đi từ một đỉnh đến chính nó"
+  },
+  {
+    "id": 4,
+    "sourceId": 4,
+    "question": "Đường đi sơ cấp là",
+    "options": [
+      "Là đường đi lặp lại đỉnh",
+      ". Là đường đi qua tối thiểu ba cạnh",
+      "Là đường đi không lặp lại đỉnh",
+      "Là đường đi lặp lại đỉnh và không lặp lại cạnh"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 4 trong bộ Toán rời rạc 2. Đáp án đúng: Là đường đi không lặp lại đỉnh"
+  },
+  {
+    "id": 5,
+    "sourceId": 5,
+    "question": "Đường đi đơn giản là",
+    "options": [
+      "Là đường đi lặp lại cạnh và lặp lại đỉnh",
+      "Là đường đi lặp lại cạnh",
+      "Là đường đi qua tối thiểu ba cạnh",
+      "Là đường đi không lặp lại cạnh"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 5 trong bộ Toán rời rạc 2. Đáp án đúng: Là đường đi không lặp lại cạnh"
+  },
+  {
+    "id": 6,
+    "sourceId": 6,
+    "question": "Đỉnh cô lập là",
+    "options": [
+      "Đỉnh có bậc khác 0",
+      "Đỉnh có bậc bằng 0",
+      "Đỉnh có bậc bằng 1",
+      "Đỉnh có bậc bằng 2"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 6 trong bộ Toán rời rạc 2. Đáp án đúng: Đỉnh có bậc bằng 0"
+  },
+  {
+    "id": 7,
+    "sourceId": 7,
+    "question": "Đỉnh treo là",
+    "options": [
+      "Đỉnh có bậc khác 1",
+      "Đỉnh có bậc bằng 0",
+      "Đỉnh có bậc bằng 1",
+      "Đỉnh có bậc bằng 2"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 7 trong bộ Toán rời rạc 2. Đáp án đúng: Đỉnh có bậc bằng 1"
+  },
+  {
+    "id": 8,
+    "sourceId": 8,
+    "question": "Đồ thị đầy đủ là gì?",
+    "options": [
+      "Là đồ thị mà mọi đỉnh đều cùng bậc",
+      "Là đồ thị có khuyên",
+      "Là đồ thị mà mọi đỉnh đều kề nhau",
+      "Là đồ thị liên thông"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 8 trong bộ Toán rời rạc 2. Đáp án đúng: Là đồ thị mà mọi đỉnh đều kề nhau"
+  },
+  {
+    "id": 9,
+    "sourceId": 9,
+    "question": "Đồ thị đều là gì?",
+    "options": [
+      "Là đồ thị có khuyên",
+      "Là đồ thị mà mọi đỉnh đều cùng bậc",
+      "Là đồ thị mà mọi đỉnh đều kề nhau",
+      "Là đồ thị liên thông"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 9 trong bộ Toán rời rạc 2. Đáp án đúng: Là đồ thị mà mọi đỉnh đều cùng bậc"
+  },
+  {
+    "id": 10,
+    "sourceId": 10,
+    "question": "Khớp của đồ thị là gì?",
+    "options": [
+      "Là đỉnh mà khi thêm đỉnh đó vào đồ thị đang không liên thông trở nên liên thông",
+      "Là đỉnh mà khi bỏ đỉnh đó đi đồ thị vẫn liên thông",
+      "Là đỉnh bất kì của đồ thị",
+      "Là đỉnh mà khi bỏ đỉnh đó đi đồ thị đang liên thông trở nên không liên thông"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 10 trong bộ Toán rời rạc 2. Đáp án đúng: Là đỉnh mà khi bỏ đỉnh đó đi đồ thị đang liên thông trở nên không liên thông"
+  },
+  {
+    "id": 11,
+    "sourceId": 11,
+    "question": "Cầu của đồ thị là gì?",
+    "options": [
+      "Là cạnh mà khi thêm cạnh đó vào đồ thị đang không liên thông trở nên liên thông",
+      "Là cạnh mà khi bỏ cạnh đó đi đồ thị đang liên thông trở nên không liên thông",
+      "Là cạnh mà khi bỏ cạnh đó đi đồ thị vẫn liên thông",
+      "Là cạnh bất kì của đồ thị"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 11 trong bộ Toán rời rạc 2. Đáp án đúng: Là cạnh mà khi bỏ cạnh đó đi đồ thị đang liên thông trở nên không liên thông"
+  },
+  {
+    "id": 12,
+    "sourceId": 12,
+    "question": "Đường đi Euler là:”",
+    "options": [
+      "Đường đi qua tất cả các cạnh mỗi cạnh chỉ qua duy nhất một lần",
+      "Đường đi lặp lại cạnh",
+      "Đường đi lặp lại cạnh và không lặp lại đỉnh",
+      "Đường đi lặp lại cạnh và lặp lại đỉnh"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 12 trong bộ Toán rời rạc 2. Đáp án đúng: Đường đi qua tất cả các cạnh mỗi cạnh chỉ qua duy nhất một lần"
+  },
+  {
+    "id": 13,
+    "sourceId": 13,
+    "question": "Chu trình Euler là",
+    "options": [
+      "Chu trình đi qua tất cả các đỉnh mỗi đỉnh chỉ qua duy nhất một lần",
+      "Chu trình lặp lại cạnh",
+      "Chu trình không lặp lại đỉnh",
+      "Chu trình đi qua tất cả các cạnh mỗi cạnh chỉ qua duy nhất một lần"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 13 trong bộ Toán rời rạc 2. Đáp án đúng: Chu trình đi qua tất cả các cạnh mỗi cạnh chỉ qua duy nhất một lần"
+  },
+  {
+    "id": 14,
+    "sourceId": 14,
+    "question": "Điều kiện để một đồ thị vô hướng có chu trình Euler là",
+    "options": [
+      "Đồ thị mà mọi đỉnh đều có bậc chẵn",
+      "Đồ thị liên thông và mọi đỉnh đều có bậc lẻ",
+      "Đồ thị liên thông và mọi đỉnh đều có bậc chẵn",
+      "Đồ thị liên thông"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 14 trong bộ Toán rời rạc 2. Đáp án đúng: Đồ thị liên thông và mọi đỉnh đều có bậc chẵn"
+  },
+  {
+    "id": 15,
+    "sourceId": 15,
+    "question": "Điều kiện để đồ thị vô hướng có đường đi Euler là",
+    "options": [
+      "Đồ thị liên thông",
+      "Đồ thị liên thông và có hai đỉnh bậc lẻ, các đỉnh còn lại có bậc chẵn",
+      "Đồ thị có đúng hai đỉnh bậc lẻ",
+      "Đồ thị mà mọi đỉnh đều có bậc chẵn"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 15 trong bộ Toán rời rạc 2. Đáp án đúng: Đồ thị liên thông và có hai đỉnh bậc lẻ, các đỉnh còn lại có bậc chẵn"
+  },
+  {
+    "id": 16,
+    "sourceId": 16,
+    "question": "Ma trận kề là ma trận biểu diễn mối liên quan giữa",
+    "options": [
+      "Đỉnh - Cạnh",
+      "Đỉnh - Đỉnh",
+      "Cạnh - Cạnh",
+      "Không có đáp án đúng"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 16 trong bộ Toán rời rạc 2. Đáp án đúng: Đỉnh - Đỉnh"
+  },
+  {
+    "id": 17,
+    "sourceId": 17,
+    "question": "Số phần tử trên ma trận kề biểu diễn Graph G(V,E) bằng",
+    "options": [
+      "|V|.|V|",
+      "|E|.|E|",
+      "|V|.|E|",
+      "|V|+|E|"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 17 trong bộ Toán rời rạc 2. Đáp án đúng: |V|.|V|"
+  },
+  {
+    "id": 18,
+    "sourceId": 18,
+    "question": "Số phần tử trên ma trận liên thuộc đỉnh cạnh biểu diễn Graph có hướng G(V,E) bằng",
+    "options": [
+      "|V|.|V|",
+      "|V|.|E|",
+      "|E|.|E|",
+      "|V|+|E|"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 18 trong bộ Toán rời rạc 2. Đáp án đúng: |V|.|E|"
+  },
+  {
+    "id": 19,
+    "sourceId": 19,
+    "question": "Ma trận liên thuộc đỉnh cạnh chỉ sử dụng cho đồ thị",
+    "options": [
+      "Vô hướng",
+      "Có trọng số",
+      "Có hướng",
+      "Có hướng và có trọng số"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 19 trong bộ Toán rời rạc 2. Đáp án đúng: Có hướng"
+  },
+  {
+    "id": 20,
+    "sourceId": 20,
+    "question": "Với đồ thị vô hướng G(V,E), nếu sử dụng phương pháp danh sách kề để lưu giữ đồ thị thì số ô nhớ máy tính cần sử dụng là",
+    "options": [
+      "|E|",
+      "|V|",
+      "|V|.|E|",
+      "2|E|"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 20 trong bộ Toán rời rạc 2. Đáp án đúng: 2|E|"
+  },
+  {
+    "id": 21,
+    "sourceId": 21,
+    "question": "Với đồ thị có hướng G(V,E), nếu sử dụng phương pháp danh sách kề để lưu giữ đồ thị thì số ô nhớ máy tính cần sử dụng là",
+    "options": [
+      "|V|",
+      "|E|",
+      "|V|+|E|",
+      "2|E|"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 21 trong bộ Toán rời rạc 2. Đáp án đúng: |E|"
+  },
+  {
+    "id": 22,
+    "sourceId": 22,
+    "question": "Với đồ thị có hướng G(V,E), nếu sử dụng phương pháp danh sách cạnh để lưu giữ đồ thị thì số ô nhớ máy tính cần sử dụng là",
+    "options": [
+      "|V|",
+      "|E|",
+      "|V|+|E|",
+      "2|E|"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 22 trong bộ Toán rời rạc 2. Đáp án đúng: |E|"
+  },
+  {
+    "id": 23,
+    "sourceId": 23,
+    "question": "Với đồ thị có hướng G(V,E), nếu biểu diễn bằng ma trận kề thì số phần tử khác không bằng",
+    "options": [
+      "|E|",
+      "|V|",
+      "|V|+|E|",
+      "2|E|"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 23 trong bộ Toán rời rạc 2. Đáp án đúng: |E|"
+  },
+  {
+    "id": 24,
+    "sourceId": 24,
+    "question": "Với đồ thị đơn vô hướng , nếu biểu diễn bằng ma trận kề thì số phần tử bằng 1 bằng",
+    "options": [
+      "2|V|",
+      "|E|",
+      "|V|+|E|",
+      "2|E|"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 24 trong bộ Toán rời rạc 2. Đáp án đúng: 2|E|"
+  },
+  {
+    "id": 25,
+    "sourceId": 25,
+    "question": "Trong ma trận liên thuộc đỉnh cạnh mỗi phần tử trên ma trận có thể nhận mấy giá trị?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 25 trong bộ Toán rời rạc 2. Đáp án đúng: 3"
+  },
+  {
+    "id": 26,
+    "sourceId": 26,
+    "question": "Trên ma trận kề biểu diễn đồ thị vô hướng, bậc của một đỉnh bằng",
+    "options": [
+      "Tổng số phần tử khác 0 trên hàng hoặc trên cột tương ứng",
+      "Tổng số phần tử khác 0 trên hàng và trên cột tương ứng",
+      "Tổng số phần tử bằng 0 trên hàng tương ứng",
+      "Tổng số phần tử bằng 0 trên cột tương ứng"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 26 trong bộ Toán rời rạc 2. Đáp án đúng: Tổng số phần tử khác 0 trên hàng hoặc trên cột tương ứng"
+  },
+  {
+    "id": 27,
+    "sourceId": 27,
+    "question": "Chu trình Hamilton là",
+    "options": [
+      "Chu trình qua tất cả các đỉnh",
+      "Chu trình qua tất cả các đỉnh, mỗi đỉnh duy nhất 1 lần",
+      "Chu trình lặp lại đỉnh",
+      "Chu trình lặp lại đỉnh và không lặp lại cạnh"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 27 trong bộ Toán rời rạc 2. Đáp án đúng: Chu trình qua tất cả các đỉnh, mỗi đỉnh duy nhất 1 lần"
+  },
+  {
+    "id": 28,
+    "sourceId": 28,
+    "question": "Đường đi Hamilton là",
+    "options": [
+      "Đường đi lặp lại đỉnh và không lặp lại cạnh",
+      "Đường đi lặp lại đỉnh",
+      "Đường đi qua tất cả các đỉnh, mỗi đỉnh duy nhất 1 lần",
+      "Đường đi qua tất cả các đỉnh"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 28 trong bộ Toán rời rạc 2. Đáp án đúng: Đường đi qua tất cả các đỉnh, mỗi đỉnh duy nhất 1 lần"
+  },
+  {
+    "id": 29,
+    "sourceId": 29,
+    "question": "Graph G(V,E) với |V| = n, |E| = m và có hai khuyên thì trên đường chéo chính của ma trận biểu diễn G(V,E) có bao nhiêu phần tử bằng 0 ?",
+    "options": [
+      "n+2",
+      "n^2",
+      "n-2",
+      "2"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 29 trong bộ Toán rời rạc 2. Đáp án đúng: n-2"
+  },
+  {
+    "id": 30,
+    "sourceId": 30,
+    "question": "Graph G(V,E) với |V| = n, |E| = m và có hai khuyên thì trên đường chéo chính của ma trận biểu diễn G(V,E) có bao nhiêu phần tử bằng 1 ?",
+    "options": [
+      "n+2",
+      "n-2",
+      "n^2",
+      "2"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 30 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 31,
+    "sourceId": 31,
+    "question": "Graph G(V,E) với V={a,b,c,d,e}; E ={ab,bc,cd,ca,de}. Đồ thị biểu diễn G(V,E) có bao nhiêu cầu?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 31 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 32,
+    "sourceId": 32,
+    "question": "Graph G(V,E) với V={a,b,c,d,e}; E ={ab,bc,cd,ca,de}. Đồ thị biểu diễn G(V,E) bao nhiêu khớp?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 32 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 33,
+    "sourceId": 33,
+    "question": "Điều kiện để đồ thị có n đỉnh là đồ thị đầy đủ là",
+    "options": [
+      "Đồ thị có số cạnh bằng n(n+1)/2",
+      "Đồ thị có số cạnh bằng n(n-1)/2",
+      "Đồ thị có số cạnh bằng n(n-1)",
+      "Đồ thị có số cạnh bằng n(n+1)"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 33 trong bộ Toán rời rạc 2. Đáp án đúng: Đồ thị có số cạnh bằng n(n-1)/2"
+  },
+  {
+    "id": 34,
+    "sourceId": 34,
+    "question": "Graph G(V,E) có 7 đỉnh thì phải có mấy cạnh để là Graph đầy đủ?",
+    "options": [
+      "15",
+      "20",
+      "14",
+      "21"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 34 trong bộ Toán rời rạc 2. Đáp án đúng: 21"
+  },
+  {
+    "id": 35,
+    "sourceId": 35,
+    "question": "Graph G(V,E) có 9 đỉnh và 22 cạnh thì phải thêm bao nhiêu cạnh nữa để được một Graph đầy đủ?",
+    "options": [
+      "16",
+      "14",
+      "20",
+      "12"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 35 trong bộ Toán rời rạc 2. Đáp án đúng: 14"
+  },
+  {
+    "id": 36,
+    "sourceId": 36,
+    "question": "Graph G(V,E) 2-đều với 5 đỉnh thì có bao nhiêu cạnh ?",
+    "options": [
+      "2",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 36 trong bộ Toán rời rạc 2. Đáp án đúng: 5"
+  },
+  {
+    "id": 37,
+    "sourceId": 37,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) | u,v ∈V; u< v và nguyên tố cùng nhau}. Graph có hướng G(V,E) có bao nhiêu cung?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 37 trong bộ Toán rời rạc 2. Đáp án đúng: 6"
+  },
+  {
+    "id": 38,
+    "sourceId": 38,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) | u,v ∈V; u< v và nguyên tố cùng nhau}. Graph có hướng G(V,E) có bao nhiêu đỉnh cô lập ?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 38 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 39,
+    "sourceId": 39,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Graph có hướng G(V,E) với đỉnh 5 có bao nhiêu bậc vào?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 39 trong bộ Toán rời rạc 2. Đáp án đúng: 3"
+  },
+  {
+    "id": 40,
+    "sourceId": 40,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Graph có hướng G(V,E) với đỉnh 5 có bao nhiêu bậc ra?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 40 trong bộ Toán rời rạc 2. Đáp án đúng: 1"
+  },
+  {
+    "id": 41,
+    "sourceId": 41,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) | u,v ∈V; u< v và nguyên tố cùng nhau}. Graph có hướng G(V,E) bậc tại đỉnh 5 bằng bao nhiêu?",
+    "options": [
+      "5",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 41 trong bộ Toán rời rạc 2. Đáp án đúng: 4"
+  },
+  {
+    "id": 42,
+    "sourceId": 42,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Ma trận kề biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử?",
+    "options": [
+      "24",
+      "20",
+      "25",
+      "15"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 42 trong bộ Toán rời rạc 2. Đáp án đúng: 25"
+  },
+  {
+    "id": 43,
+    "sourceId": 43,
+    "question": "Cho V={2,3,4,5,6}; E={ (u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Ma trận kề biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử bằng 0?",
+    "options": [
+      "19",
+      "18",
+      "20",
+      "15"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 43 trong bộ Toán rời rạc 2. Đáp án đúng: 19"
+  },
+  {
+    "id": 44,
+    "sourceId": 44,
+    "question": "Cho V={2,3,4,5,6}; E={ (u,v) | u,v ∈V; u< v và nguyên tố cùng nhau}. Ma trận kề biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử khác 0?",
+    "options": [
+      "8",
+      "6",
+      "0",
+      "5"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 44 trong bộ Toán rời rạc 2. Đáp án đúng: 6"
+  },
+  {
+    "id": 45,
+    "sourceId": 45,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) | u,v ∈V; u< v và nguyên tố cùng nhau. Trên đường chéo chính của ma trận kề biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử bằng 0?",
+    "options": [
+      "12",
+      "6",
+      "5",
+      "9"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 45 trong bộ Toán rời rạc 2. Đáp án đúng: 5"
+  },
+  {
+    "id": 46,
+    "sourceId": 46,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Ma trận liên thuộc đỉnh-cạnh biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử bằng 0?",
+    "options": [
+      "10",
+      "18",
+      "16",
+      "12"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 46 trong bộ Toán rời rạc 2. Đáp án đúng: 18"
+  },
+  {
+    "id": 47,
+    "sourceId": 47,
+    "question": "Cho V={2,3,4,5,6}; E={(u,v) / u,v thuộc V; u < v và nguyên tố cùng nhau}. Ma trận liên thuộc đỉnh-cạnh biểu diễn Graph có hướng G(V,E) có bao nhiêu phần tử khác 0?",
+    "options": [
+      "10",
+      "5",
+      "9",
+      "12"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 47 trong bộ Toán rời rạc 2. Đáp án đúng: 12"
+  },
+  {
+    "id": 48,
+    "sourceId": 48,
+    "question": "Graph G(V,E) với V={a,b,c,d}; E ={ab,ac,ad,bc,bd}. Khẳng định nào sau đây là đúng?",
+    "options": [
+      "G không có đường đi Euler",
+      "G có chu trình Euler",
+      "G có đường đi Euler",
+      "G là một cây"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 48 trong bộ Toán rời rạc 2. Đáp án đúng: G có đường đi Euler"
+  },
+  {
+    "id": 49,
+    "sourceId": 49,
+    "question": "Graph G(V,E) với V={a,b,c,d}; E ={ab,ac,ad,bc,bd}. Khẳng định nào sau đây là đúng?",
+    "options": [
+      "G là đồ thị đều",
+      "G có số đỉnh bậc chẵn bằng số đỉnh bặc lẻ",
+      "G là đồ thị đầy đủ",
+      "G không có đường đi Euler"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 49 trong bộ Toán rời rạc 2. Đáp án đúng: G có số đỉnh bậc chẵn bằng số đỉnh bặc lẻ"
+  },
+  {
+    "id": 50,
+    "sourceId": 50,
+    "question": "Graph G(V,E) với V ={a,b,c,d,e}; E ={ab,ac,bc,cd,de}. Trong Graph G(V,E) có bao nhiêu đường đi sơ cấp từ e đến a?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 50 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 51,
+    "sourceId": 51,
+    "question": "Graph G(V,E) với V ={a,b,c,d,e}; E ={ab,ac,bc,cd,de}. Trong Graph G(V,E) có bao nhiêu đường đi sơ cấp từ e đến a có độ dài 3?",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 51 trong bộ Toán rời rạc 2. Đáp án đúng: 1"
+  },
+  {
+    "id": 52,
+    "sourceId": 52,
+    "question": "Trong đồ thị đầy đủ K4 khẳng định nào sau đây đúng",
+    "options": [
+      "K4 có 8 cạnh",
+      "K4 có chu trình Euler",
+      "K4 có 6 cạnh",
+      "K4 có đường đi Euler"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 52 trong bộ Toán rời rạc 2. Đáp án đúng: K4 có 6 cạnh"
+  },
+  {
+    "id": 53,
+    "sourceId": 53,
+    "question": "Trong đồ thị đầy đủ K4 khẳng định nào sau đây sai",
+    "options": [
+      "K4 có chu trình Euler",
+      "K4 không có chu trình Euler",
+      "K4 có 6 cạnh",
+      "K4 liên thông"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 53 trong bộ Toán rời rạc 2. Đáp án đúng: K4 có chu trình Euler"
+  },
+  {
+    "id": 54,
+    "sourceId": 54,
+    "question": "Trong đồ thị đầy đủ K5 khẳng định nào sau đây đúng",
+    "options": [
+      "K5 có 10 cạnh",
+      "K5 có 16 cạnh",
+      "K5 có 15 cạnh",
+      "K5 không có chu trình Euler"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 54 trong bộ Toán rời rạc 2. Đáp án đúng: K5 có 10 cạnh"
+  },
+  {
+    "id": 55,
+    "sourceId": 55,
+    "question": "Trong đồ thị đầy đủ K5 khẳng định nào sau đây sai",
+    "options": [
+      "K5 có chu trình Euler",
+      "K5 có có 10 cạnh",
+      "K5 không có chu trình Euler",
+      "K5 liên thông"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 55 trong bộ Toán rời rạc 2. Đáp án đúng: K5 có có 10 cạnh"
+  },
+  {
+    "id": 56,
+    "sourceId": 56,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) có bao nhiêu đường đi sơ cấp từ a đến e?",
+    "options": [
+      "5",
+      "6",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 56 trong bộ Toán rời rạc 2. Đáp án đúng: 6"
+  },
+  {
+    "id": 57,
+    "sourceId": 57,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) đường đi sơ cấp ngắn nhất từ a đến e qua bao nhiêu cạnh?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 57 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 58,
+    "sourceId": 58,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Khẳng định nào sau đây đúng",
+    "options": [
+      "G không có đường đi Euler",
+      "G là đồ thị đầy đủ",
+      "G có đường đi Euler",
+      "G là đồ thị đều"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 58 trong bộ Toán rời rạc 2. Đáp án đúng: G có đường đi Euler"
+  },
+  {
+    "id": 59,
+    "sourceId": 59,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ac,bc,cd,ec,ed}. Graph G(V,E) có bao nhiêu khớp?",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 59 trong bộ Toán rời rạc 2. Đáp án đúng: 1"
+  },
+  {
+    "id": 60,
+    "sourceId": 60,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ac,bc,cd,ec,ed}. Graph G(V,E) có bao nhiêu cầu?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 60 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 61,
+    "sourceId": 61,
+    "question": "Cây là một đồ thị",
+    "options": [
+      "Đơn, liên thông và có chu trình",
+      "Có chu trình",
+      "Không liên thông",
+      "Đơn, liên thông và không có chu trình"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 61 trong bộ Toán rời rạc 2. Đáp án đúng: Đơn, liên thông và không có chu trình"
+  },
+  {
+    "id": 62,
+    "sourceId": 62,
+    "question": "Cho T là một cây có n đỉnh (n>=2). Khẳng định nào sau đây là đúng",
+    "options": [
+      "T liên thông và có n cạnh",
+      "T không có chu trình và có n cạnh",
+      "T liên thông và có (n-1) cạnh",
+      "T có chu trình và có (n-1) cạnh"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 62 trong bộ Toán rời rạc 2. Đáp án đúng: T liên thông và có (n-1) cạnh"
+  },
+  {
+    "id": 63,
+    "sourceId": 63,
+    "question": "Cho T là một cây có gốc. Khẳng định nào sau đây đúng",
+    "options": [
+      "Gốc có bậc vào bằng1",
+      "Lá có bậc ra khác 0",
+      "Gốc có bậc vào bằng 0",
+      "Lá có bậc ra bằng 1"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 63 trong bộ Toán rời rạc 2. Đáp án đúng: Gốc có bậc vào bằng 0"
+  },
+  {
+    "id": 64,
+    "sourceId": 64,
+    "question": "Cho T là một cây có gốc. Khẳng định nào sau đây đúng",
+    "options": [
+      "Lá có bậc ra khác 0",
+      "Lá có bậc ra bằng 0",
+      "Gốc có bậc vào bằng 1",
+      "Lá có bậc ra bằng 1"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 64 trong bộ Toán rời rạc 2. Đáp án đúng: Lá có bậc ra bằng 0"
+  },
+  {
+    "id": 65,
+    "sourceId": 65,
+    "question": "Cây bao trùm ngắn nhất là",
+    "options": [
+      "Cây bao trùm có trọng số lớn nhất",
+      "Cây bao trùm có trọng số bé nhất",
+      "Cây bao trùm của đồ thị",
+      "Không có đáp án đúng"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 65 trong bộ Toán rời rạc 2. Đáp án đúng: Cây bao trùm có trọng số bé nhất"
+  },
+  {
+    "id": 66,
+    "sourceId": 66,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e,f}, E = {ab,bc,cd,de,ef,fc,da,fb,fa}. Trong đồ thị G phương án nào sau đây đúng?",
+    "options": [
+      "G không có đường đi Euler",
+      "G có chu trình Euler",
+      "G không có chu trình Hamilton",
+      "G có đường đi Euler"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 66 trong bộ Toán rời rạc 2. Đáp án đúng: G không có đường đi Euler"
+  },
+  {
+    "id": 67,
+    "sourceId": 67,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e,f}, E = {ab,bc,cd,de,ef,fc,da,fb,fa}. Trong đồ thị G phương án nào sau đây sai?",
+    "options": [
+      "G không có chu trình Euler",
+      "G có chu trình Hamilton",
+      "G có chu trình Euler",
+      "G là đồ thi liên thông"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 67 trong bộ Toán rời rạc 2. Đáp án đúng: G có chu trình Euler"
+  },
+  {
+    "id": 68,
+    "sourceId": 68,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e,f}, E = {ab,bc,cd,de,ef,fc,da,fb,fa}. Trong đồ thị G phương án nào sau đây đúng?",
+    "options": [
+      "G có chu trình Euler",
+      "G có đường Euler",
+      "G là đồ thị không liên thông",
+      "G không có chu trình Hamilton",
+      "G có chu trình Hamilton"
+    ],
+    "correct": 4,
+    "explanation": "Câu hỏi gốc số 68 trong bộ Toán rời rạc 2. Đáp án đúng: G có chu trình Hamilton"
+  },
+  {
+    "id": 69,
+    "sourceId": 69,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,cd,de của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 69 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh bc,cd,de của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 70,
+    "sourceId": 70,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ac,ad của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 70 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh bc,ac,ad của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 71,
+    "sourceId": 71,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G.",
+      "Xóa cạnh ab,ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 71 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh ab,ac,ad của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 72,
+    "sourceId": 72,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae,ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ad,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 72 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh bc,ad,ae của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 73,
+    "sourceId": 73,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ac,ae của G thì được cây bao trùm của G",
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 73 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh bc,ac,ae của G thì được cây bao trùm của G"
+  },
+  {
+    "id": 74,
+    "sourceId": 74,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh cd,ac,ad của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 74 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh cd,ac,ad của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 75,
+    "sourceId": 75,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ac,ae, ad,bc,cd,de}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "Xóa cạnh bc,ab,ae của G thì được cây bao trùm của G.",
+      "Xóa cạnh bc,ab,ac của G thì được cây bao trùm của G.",
+      "Xóa cạnh ac,ad của G thì được cây bao trùm của G.",
+      "Xóa cạnh de,ac,ad của G thì được cây bao trùm của G."
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 75 trong bộ Toán rời rạc 2. Đáp án đúng: Xóa cạnh de,ac,ad của G thì được cây bao trùm của G."
+  },
+  {
+    "id": 76,
+    "sourceId": 76,
+    "question": "Graph vô hướng G(V,E) với V={a,b,c,d,e,f}; E={ab,ae,af,bc,ce,cd,de, ef}. Trong đồ thị G phải bớt đi số cạnh để G là đồ thị 2_đều",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 76 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 77,
+    "sourceId": 77,
+    "question": "Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải thêm vào số cạnh để G là đồ thị đầy đủ K4 là",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 77 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 78,
+    "sourceId": 78,
+    "question": "Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải bớt đi số cạnh để G là đồ thị đầy đủ K4 là",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 78 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 79,
+    "sourceId": 79,
+    "question": "Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phương án nào sau đây là đúng",
+    "options": [
+      "G là đồ thị 3-đều",
+      "G là đồ thị 2-đều",
+      "G là đồ thị 4-đều",
+      "G là đồ thị 5-đều"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 79 trong bộ Toán rời rạc 2. Đáp án đúng: G là đồ thị 3-đều"
+  },
+  {
+    "id": 80,
+    "sourceId": 80,
+    "question": "Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải thêm vào số cạnh để G là đồ thị đầy đủ K5 là",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 80 trong bộ Toán rời rạc 2. Đáp án đúng: 4"
+  },
+  {
+    "id": 81,
+    "sourceId": 81,
+    "question": "Graph vô hướng G(V,E) với V={a,b,c,d,e}; E={ab,ad,ac,bc,bd,cd,ae}. Trong đồ thị G phải thêm vào số cạnh để G là đồ thị 4_đều là",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 81 trong bộ Toán rời rạc 2. Đáp án đúng: 3"
+  },
+  {
+    "id": 82,
+    "sourceId": 82,
+    "question": "Graph vô hướng G(V,E) với V={a,b,c,d,e}; E={ab,ad,ac,bc,bd,cd,ae}. Trong đồ thị G phải thêm vào những cạnh nào sau đây để G là đồ thị 4_đều",
+    "options": [
+      "be,ce",
+      "be,ce,de",
+      "be,de",
+      "de,ce"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 82 trong bộ Toán rời rạc 2. Đáp án đúng: be,ce,de"
+  },
+  {
+    "id": 83,
+    "sourceId": 83,
+    "question": "Graph vô hướng G(V,E) với V={a,b,c,d,e}; E={ab,ad,ac,bc,bd,cd,ae}. Trong đồ thị G phải thêm vào số cạnh để G vừa là đồ thị đều vừa là đồ thị đầy đủ là",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 83 trong bộ Toán rời rạc 2. Đáp án đúng: 3"
+  },
+  {
+    "id": 84,
+    "sourceId": 84,
+    "question": "Graph vô hướng G(V,E) với V={a,b,c,d,e}; E={ab,ad,ac,bc,bd,cd,ae}. Phương án nào sau đây đúng",
+    "options": [
+      "G là đồ thị đều",
+      "G là đồ thị đầy đủ",
+      "G là đồ thị liên thông",
+      "G là đồ thị Eurler"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 84 trong bộ Toán rời rạc 2. Đáp án đúng: G là đồ thị liên thông"
+  },
+  {
+    "id": 85,
+    "sourceId": 85,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e,f}; E = {ab,ae,af,bc,ce,cd,de,ef}. Trong đồ thị G để các đỉnh đều có bậc bằng 2 phải bớt đi các cạnh nào sau đây?",
+    "options": [
+      "ae",
+      "be",
+      "ce",
+      "ae, ce"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 85 trong bộ Toán rời rạc 2. Đáp án đúng: ae, ce"
+  },
+  {
+    "id": 86,
+    "sourceId": 86,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e,f}; E = {ab,ae,af,bc,ce,cd,de,ef}. Trong đồ thị G phải bớt đi bao nhiêu cạnh để G là đồ thị 2_đều?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 86 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 87,
+    "sourceId": 87,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải thêm vào bao nhiêu cạnh để G là đồ thị đầy đủ K4?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 87 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 88,
+    "sourceId": 88,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phương án nào sau đây là đúng?",
+    "options": [
+      "G là đồ thị 3-đều.",
+      "G là đồ thị 2-đều.",
+      "G là đồ thị 4-đều.",
+      "G là đồ thị 5-đều."
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 88 trong bộ Toán rời rạc 2. Đáp án đúng: G là đồ thị 3-đều."
+  },
+  {
+    "id": 89,
+    "sourceId": 89,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d,e}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải thêm vào bao nhiêu cạnh để G là đồ thị đầy đủ K5?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 89 trong bộ Toán rời rạc 2. Đáp án đúng: 4"
+  },
+  {
+    "id": 90,
+    "sourceId": 90,
+    "question": "Cho Graph vô hướng G(V,E) với V = {a,b,c,d}; E = {ab,ad,ac,bc,bd,cd}. Trong đồ thị G phải thêm vào bao nhiêu cạnh để G vừa là đồ thị đều vừa là đồ thị đầy đủ?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "4"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 90 trong bộ Toán rời rạc 2. Đáp án đúng: 0"
+  },
+  {
+    "id": 91,
+    "sourceId": 91,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e,f}, E ={ab,bc,cd,de,ef,fc,da,fb,fa}. Trong Graph G(V,E) số đường đi sơ cấp từ b đến c là phương án nào sau đây",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 91 trong bộ Toán rời rạc 2. Đáp án đúng: 5"
+  },
+  {
+    "id": 92,
+    "sourceId": 92,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e,f}, E ={ab,bc,cd,de,ef,fc,da,fb,fa}. Trong Graph G(V,E) đường đi sơ cấp ngắn nhất từ b đến c qua số cạnh là phương án nào sau đây:”",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 92 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 93,
+    "sourceId": 93,
+    "question": "Graph G(V,E) với V={a,b,c,d,e}, E ={ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) có bao nhiêu đường đi sơ cấp từ a đến e?",
+    "options": [
+      "5",
+      "6",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 93 trong bộ Toán rời rạc 2. Đáp án đúng: 6"
+  },
+  {
+    "id": 94,
+    "sourceId": 94,
+    "question": "Graph G(V,E) với V={a,b,c,d,e},E={ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) số đường đi sơ cấp từ a đến e có độ dài 2 là",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 94 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 95,
+    "sourceId": 95,
+    "question": "Graph G(V,E) với V={a,b,c,d,e},E={ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) số đường đi sơ cấp từ a đến e có độ dài 3 là",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 95 trong bộ Toán rời rạc 2. Đáp án đúng: 3"
+  },
+  {
+    "id": 96,
+    "sourceId": 96,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) số đường đi sơ cấp từ a đến e có độ dài 4 là",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "correct": 3,
+    "explanation": "Câu hỏi gốc số 96 trong bộ Toán rời rạc 2. Đáp án đúng: 1"
+  },
+  {
+    "id": 97,
+    "sourceId": 97,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Trong Graph G(V,E) đường đi sơ cấp ngắn nhất từ a đến e qua số cạnh là",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 97 trong bộ Toán rời rạc 2. Đáp án đúng: 2"
+  },
+  {
+    "id": 98,
+    "sourceId": 98,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Khẳng định nào sau đây đúng",
+    "options": [
+      "G không có chu trình Euler",
+      "G có chu trình Euler",
+      "G không có chu trình Hamilton",
+      "G không có đường đi Euler"
+    ],
+    "correct": 0,
+    "explanation": "Câu hỏi gốc số 98 trong bộ Toán rời rạc 2. Đáp án đúng: G không có chu trình Euler"
+  },
+  {
+    "id": 99,
+    "sourceId": 99,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Khẳng định nào sau đây đúng",
+    "options": [
+      "G không có chu trình Hamilton",
+      "G có chu trình Hamilton",
+      "G có chu trình Euler",
+      "G không có đường đi Euler"
+    ],
+    "correct": 1,
+    "explanation": "Câu hỏi gốc số 99 trong bộ Toán rời rạc 2. Đáp án đúng: G có chu trình Hamilton"
+  },
+  {
+    "id": 100,
+    "sourceId": 100,
+    "question": "Graph G(V,E) với V = {a,b,c,d,e}, E = {ab,ad,bc,bd,be,ce,de}. Khẳng định nào sau đây đúng",
+    "options": [
+      "G không có đường đi Euler",
+      "G là đồ thị đầy đủ",
+      "G có đường đi Euler",
+      "G là đồ thị đều"
+    ],
+    "correct": 2,
+    "explanation": "Câu hỏi gốc số 100 trong bộ Toán rời rạc 2. Đáp án đúng: G có đường đi Euler"
+  }
+]

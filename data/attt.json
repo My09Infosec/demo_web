@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "Thuật toán mã hóa nào dưới đây thuộc nhóm thuật toán mã hóa đối xứng?",
+    "options": [
+      "RSA",
+      "AES",
+      "ECC",
+      "Diffie-Hellman"
+    ],
+    "correct": 1,
+    "explanation": "AES (Advanced Encryption Standard) là tiêu chuẩn mật mã đối xứng điển hình sử dụng cùng một khóa bảo mật cho cả quá trình mã hóa lẫn giải mã."
+  },
+  {
+    "id": 2,
+    "question": "Giao thức bảo mật kết nối mã hóa dữ liệu truyền tải trên nền Web là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "HTTPS",
+      "SMTP"
+    ],
+    "correct": 2,
+    "explanation": "HTTPS phối hợp giao thức HTTP truyền thống và lớp bảo mật SSL/TLS nhằm mã hóa đường truyền an toàn chống nghe lén dữ liệu."
+  }
+]

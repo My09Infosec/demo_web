@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate PTIT - Web ôn thi sinh viên</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Thanh điều hướng toàn cục -->
+    <header>
+        <nav class="navbar">
+            <a class="logo" onclick="navigateTo('home')">🎓 StudyMate PTIT</a>
+            <ul class="nav-links">
+                <li><a id="nav-home" onclick="navigateTo('home')" class="active-nav">Trang chủ</a></li>
+                <li><a id="nav-subjects" onclick="navigateTo('subjects')">Chọn môn</a></li>
+                <li><a id="nav-history" onclick="navigateTo('history')">Lịch sử</a></li>
+                <li><a id="nav-guide" onclick="navigateTo('guide')">Hướng dẫn</a></li>
+            </ul>
+            <div class="user-profile">
+                <div class="avatar">SV</div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Nội dung chính ứng dụng -->
+    <main>
+
+        <!-- 1. Trang chủ -->
+        <section id="view-home" class="view-section active-view">
+            <div class="hero">
+                <h1>Chào mừng bạn đến với StudyMate PTIT!</h1>
+                <p>Nền tảng hỗ trợ ôn thi trắc nghiệm trực quan và hiệu quả dành riêng cho sinh viên Học viện.</p>
+                <button class="btn btn-primary" onclick="navigateTo('subjects')">Bắt đầu ôn tập ngay</button>
+            </div>
+
+            <h2 class="section-title">Tiến độ cá nhân</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 id="stat-subjects">0</h3>
+                    <p>Môn học đã ôn</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="stat-total-questions">0</h3>
+                    <p>Câu hỏi đã hoàn thành</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="stat-accuracy">0%</h3>
+                    <p>Tỷ lệ chính xác trung bình</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Đề xuất ôn tập phổ biến</h2>
+            <div class="recent-grid">
+                <div class="subject-card">
+                    <div class="subject-info">
+                        <h4>Mạng máy tính</h4>
+                        <p>Tổng hợp bộ câu hỏi trắc nghiệm ôn tập giữa kỳ và cuối kỳ.</p>
+                    </div>
+                    <button class="btn btn-outline" onclick="startQuiz('mmt')">Luyện tập</button>
+                </div>
+                <div class="subject-card">
+                    <div class="subject-info">
+                        <h4>Tư tưởng Hồ Chí Minh</h4>
+                        <p>Bộ câu hỏi trắc nghiệm ôn tập từ chương 1 đến chương 6.</p>
+                    </div>
+                    <button class="btn btn-outline" onclick="startQuiz('tthcm')">Luyện tập</button>
+                </div>
+                <div class="subject-card">
+                    <div class="subject-info">
+                        <h4>Toán rời rạc 2</h4>
+                        <p>Bộ câu hỏi trắc nghiệm ôn tập đồ thị, cây, Euler, Hamilton và biểu diễn đồ thị.</p>
+                    </div>
+                    <button class="btn btn-outline" onclick="startQuiz('trr2')">Luyện tập</button>
+                </div>
+                <div class="subject-card">
+                    <div class="subject-info">
+                        <h4>An toàn thông tin</h4>
+                        <p>Cơ sở mã hóa mật mã, an toàn mạng và lỗ hổng phần mềm phổ biến.</p>
+                    </div>
+                    <button class="btn btn-outline" onclick="startQuiz('attt')">Luyện tập</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Trang chọn môn học -->
+        <section id="view-subjects" class="view-section">
+            <h2 class="section-title" style="margin-bottom: 25px;">Danh mục môn học ôn luyện</h2>
+            <div class="subjects-layout">
+                <aside class="sidebar">
+                    <div class="filter-group">
+                        <h5>Theo Học Kỳ</h5>
+                        <label class="filter-option">
+                            <input type="checkbox" checked disabled> Học kỳ hiện tại
+                        </label>
+                    </div>
+                    <div class="filter-group">
+                        <h5>Khối Kiến Thức</h5>
+                        <label class="filter-option">
+                            <input type="radio" name="block" checked> Tất cả khối ngành
+                        </label>
+                    </div>
+                </aside>
+
+                <div class="recent-grid">
+                    <div class="subject-card">
+                        <div class="subject-info">
+                            <h4>Mạng máy tính</h4>
+                            <p>Cơ sở lý thuyết mô hình OSI, TCP/IP, các giao thức mạng cốt lõi.</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="startQuiz('mmt')">Vào làm đề</button>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-info">
+                            <h4>Tư tưởng Hồ Chí Minh</h4>
+                            <p>Hệ thống 95 câu hỏi trắc nghiệm theo các chương 1 đến 6.</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="startQuiz('tthcm')">Vào làm đề</button>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-info">
+                            <h4>Toán rời rạc 2</h4>
+                            <p>Hệ thống câu hỏi trắc nghiệm về lý thuyết đồ thị, cây, Euler, Hamilton và ma trận biểu diễn.</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="startQuiz('trr2')">Vào làm đề</button>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-info">
+                            <h4>An toàn thông tin</h4>
+                            <p>Mật mã học cơ bản, xác thực hệ thống, quản lý khóa bảo mật.</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="startQuiz('attt')">Vào làm đề</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 & 4. Trang làm Quiz & Thi thử -->
+        <section id="view-quiz" class="view-section">
+            <div class="quiz-header-bar">
+                <div>
+                    <h2 id="quiz-subject-title">Môn học</h2>
+                    <span id="quiz-mode-badge" style="font-size: 14px; color: var(--text-muted);">Chế độ thi thử tự do</span>
+                </div>
+            </div>
+
+            <div class="quiz-layout">
+                <div class="quiz-container">
+                    <div id="question-box">
+                        <!-- Nội dung câu hỏi và đáp án sẽ được cập nhật bằng JS -->
+                    </div>
+
+                    <div class="quiz-navigation">
+                        <button class="btn btn-outline" id="btn-prev" onclick="changeQuestion(-1)">&lsaquo; Câu trước</button>
+                        <button class="btn btn-outline" id="btn-next" onclick="changeQuestion(1)">Câu tiếp &rsaquo;</button>
+                    </div>
+                </div>
+
+                <div class="palette-container">
+                    <div class="palette-title">Tiến độ bài làm</div>
+                    <div class="palette-grid" id="palette-buttons-grid">
+                        <!-- Các nút nhảy câu hỏi hiển thị tại đây -->
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="submitQuiz(false)">Nộp bài thi</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Trang kết quả -->
+        <section id="view-results" class="view-section">
+            <div class="results-summary">
+                <h2 style="margin-bottom: 20px;">Kết Quả Bài Làm</h2>
+                <div id="score-display" class="score-circle">8.5</div>
+                <h3 id="result-status-text" style="margin-bottom: 25px;">Hoàn thành xuất sắc!</h3>
+
+                <div class="results-details-grid">
+                    <div class="detail-item">
+                        <h5 class="text-success" id="stat-correct">0</h5>
+                        <p>Câu trả lời đúng</p>
+                    </div>
+                    <div class="detail-item">
+                        <h5 class="text-danger" id="stat-wrong">0</h5>
+                        <p>Câu trả lời sai</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: center; gap: 15px;">
+                    <button class="btn btn-primary" onclick="retryQuiz()">Làm lại đề này</button>
+                    <button class="btn btn-outline" onclick="navigateTo('subjects')">Chọn môn khác</button>
+                </div>
+            </div>
+
+            <h3 class="section-title">Xem lại chi tiết câu hỏi</h3>
+            <div id="review-questions-container" class="review-section">
+                <!-- Chi tiết đúng sai từng câu hỏi hiển thị tại đây -->
+            </div>
+        </section>
+
+        <!-- 6. Trang Lịch sử làm bài -->
+        <section id="view-history" class="view-section">
+            <div class="history-header">
+                <h2 class="section-title" style="margin: 0;">Lịch sử làm bài</h2>
+                <button class="btn btn-outline" onclick="clearHistory()">Xóa toàn bộ lịch sử</button>
+            </div>
+
+            <p id="history-empty" class="history-empty-msg">
+                Bạn chưa có lần làm bài nào được lưu. Hãy chọn một môn để bắt đầu ôn luyện!
+            </p>
+
+            <div id="history-list-container" class="history-list">
+                <!-- Các bản ghi lịch sử sẽ được render bằng JS -->
+            </div>
+        </section>
+
+        <!-- 7. Trang hướng dẫn -->
+        <section id="view-guide" class="view-section">
+            <div class="guide-container">
+                <h2 style="margin-bottom: 25px; text-align: center;">Hướng dẫn ôn tập trên StudyMate PTIT</h2>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        Làm thế nào để tìm kiếm và lựa chọn môn học cần ôn tập?
+                        <span>▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        Bạn truy cập vào mục "Chọn môn" trên thanh điều hướng, sử dụng bộ lọc bên trái hoặc click trực tiếp vào nút "Vào làm đề" trên thẻ môn học tương ứng để bắt đầu.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        Cơ chế làm bài thi trắc nghiệm hoạt động như thế nào?
+                        <span>▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        Khi bắt đầu bài thi, bạn có thể làm bài không giới hạn thời gian. Bạn có thể chọn đáp án trực tiếp, chuyển câu bằng nút điều hướng hoặc click vào ô số thứ tự ở bảng tiến độ bên phải.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        Tôi có thể xem lại đáp án và giải thích chi tiết lỗi sai ở đâu?
+                        <span>▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        Sau khi bấm "Nộp bài thi", hệ thống sẽ chuyển bạn đến Trang kết quả. Cuộn xuống phần dưới, hệ thống cung cấp toàn bộ danh sách câu hỏi kèm theo đáp án bạn đã chọn, đáp án chuẩn xác cùng phần giải thích lý thuyết chi tiết.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>Copyright &copy; 2026 StudyMate PTIT - Hỗ trợ học tập sinh viên</p>
+    </footer>
+
+    <!-- Xử lý dữ liệu câu hỏi và logic giao diện chính -->
+    <script src="js/app.js"></script>
+</body>
+</html>

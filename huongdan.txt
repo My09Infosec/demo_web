@@ -1,0 +1,5 @@
+Chạy local: 
+bước 1: - Vào Folder project
+	- Bật terminal
+	- python -m http.server 8000
+Bước 2: - mở http://localhost:8000/ trên trình duyệt.
